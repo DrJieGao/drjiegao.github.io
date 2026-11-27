@@ -55,6 +55,11 @@ Awards and Honors
 
 Open Positions
 ======
+Due to the high volume of inquiries, I may not be able to respond individually to every email from prospective students. My apologies in advance if you have reached out but have not received a response. Thank you for your understanding!
+
+The Master's and PhD positions for 2027 in my group have been filled. Due to limited funding, I am not looking for additional graduate students for 2027.
+
+<!--
 <strong>Graduate positions</strong>: I am looking for highly motivated graduate students, especially PhD students, in:
 <ul style="list-style-type:disc;">
   <li> GenAI, AI agent, and multiagent learning for networking </li>
@@ -80,7 +85,7 @@ If interested, please send the following documents to jie.gao6@carleton.ca
 <strong>Visiting Researchers</strong>: Visiting researchers with expertise in our fields are welcome, subject to university approval and applicable government policies.  
 
 <strong>Undergraduate positions</strong>: Undergraduate research assistant positions are available from time to time. Please email me if interested. 
-
+-->
 <hr> 
 
 
