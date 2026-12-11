@@ -97,6 +97,7 @@ News
  <li> [July 31, 2026]: Our paper "Scalable RL for Autonomous Cyber Defense in Varying Networks: A Transformer-based Approach," first-authored by Andrii Matsevytyi, has been accepted to IEEE GLOBECOM 2026. Congratulations, Andrii and all!
  <li> [May 15, 2026]: Our paper "Explicit Control-Energy Modeling and Multi-Metric Lifetime Analysis for WSN Clustering," first-authored by Zeng Hao, has been accepted to IEEE VTC2026-Fall. Congratulations, Zeng and all!   
  <li> [Apr. 22, 2026]: Our paper "Context, Reasoning, and Hierarchy: A Cost-Performance Study of Compound LLM Agent Design in an Adversarial POMDP," first-authored by Igor Bogdanov, has been accepted to ACM CAIS 2026. Congratulations, Igor and all!    
+ <li> [May 4, 2026]: Andrew Dopplinger joined our team as a undergraduate research student - Welcome, Andrew! </li>
  <li> [Apr. 9, 2026]: Our poster "Hierarchical and Belief-Driven Decoy Strategies for PPO-Based Autonomous Cyber Defense Agent," first-authored by Aaron Sethi, has been accepted to IEEE CCECE 2026. Congratulations, Aaron and all!    
  <li> [Mar. 17, 2026]: Our paper "DQN–Based Joint UAV Trajectory and Association Planning in NTN-Assisted Networks," first-authored by Afsoon Alidadi Shamsabadi, has been accepted to IEEE VTC2026-Spring. Congratulations, Afsoon and all! 
  <li> [Feb. 10, 2026]: Our paper "E2E Latency-Bounded Routing with SLA Guarantee under MaxWeight Scheduling," first-authored by Dawson Berry, has been accepted to IEEE INFOCOM Workshop on ICCN. Congratulations, Dawson! </li>
