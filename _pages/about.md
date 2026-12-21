@@ -92,7 +92,7 @@ If interested, please send the following documents to jie.gao6@carleton.ca
 News
 ======
 <ul style="list-style-type:disc;">
- <li> [Dec. 20, 2026]: Our paper "Hierarchical and Belief-Driven Decoy Strategies for PPO-Based Autonomous Cyber Defense Agent," first-authored by Aaron Sethi (High School Research Assistant), has been accepted to IEEE VTC2027-Spring. Congratulations, Aaron and all!!
+ <li> [Dec. 20, 2026]: Our paper "Hierarchical and Belief-Driven Decoy Strategies for PPO-Based Autonomous Cyber Defense Agent," first-authored by Aaron Sethi (High School Research Assistant), has been accepted to IEEE VTC2027-Spring. Congratulations, Aaron and all!
  <li> [Sept. 2, 2026]: Cosmas Mwaba successfully defended his master's thesis. Congratulations to Cosmas!
  <li> [Aug. 25, 2026]: Our paper "ResLearn-XR: Residual Learning for Network Traffic and Quality-of-Experience-Aware Modeling in Extended Reality," first-authored by Yoga, has been accepted to IEEE TCCN. Congratulations, Yoga and all!
  <li> [July 31, 2026]: Our paper "Scalable RL for Autonomous Cyber Defense in Varying Networks: A Transformer-based Approach," first-authored by Andrii Matsevytyi, has been accepted to IEEE GLOBECOM 2026. Congratulations, Andrii and all!
