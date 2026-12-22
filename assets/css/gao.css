@@ -111,3 +111,8 @@ dd { font-weight:600; font-variant-numeric:tabular-nums }
   article,li,.courses section,figure { break-inside:avoid }
   h2,h3 { break-after:avoid }
 }
+/* Full-width paragraphs in Research and appointments */
+#short-bio + p,
+#short-bio + p + .links + p {
+  max-width: none;
+}
