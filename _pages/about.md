@@ -28,6 +28,61 @@ redirect_from:
   <p>Funded master’s and PhD positions in my group for the 2027 intake have been filled. I am not looking for additional graduate students for 2027 and may be unable to respond to every inquiry.</p>
 </aside>
 <h2 id="short-bio">Academic appointments and background</h2>
+
+<ul class="rows">
+  <li>
+    <strong>Assistant Professor</strong>,
+    <a href="https://carleton.ca/csit/">
+      School of Information Technology</a>,
+    Carleton University (since July 2022)
+  </li>
+  <li>
+    <strong>Cross-appointment</strong>,
+    <a href="https://carleton.ca/sce/faculty/#crossappointed">
+      Department of Systems and Computer Engineering</a>,
+    Carleton University (since 2025)
+  </li>
+  <li>
+    <strong>Adjunct appointment</strong>,
+    <a href="https://www.dal.ca/faculty/computerscience/faculty-staff.html">
+      Faculty of Computer Science</a>,
+    Dalhousie University (since 2024)
+  </li>
+</ul>
+
+<details>
+  <summary>Previous appointments and education</summary>
+  <ul class="rows">
+    <li>
+      <strong>2020–2022</strong> · Assistant Professor,
+      Department of Electrical and Computer Engineering,
+      Marquette University.
+    </li>
+    <li>
+      <strong>2019–2020</strong> · Research Associate,
+      University of Waterloo, with
+      <a href="https://uwaterloo.ca/electrical-computer-engineering/profile/sshen">
+        Prof. Xuemin (Sherman) Shen</a> and
+      <a href="https://uwaterloo.ca/electrical-computer-engineering/profile/wzhuang">
+        Prof. Weihua Zhuang</a>.
+    </li>
+    <li>
+      <strong>2017–2019</strong> · NSERC Postdoctoral Fellow,
+      Toronto Metropolitan University, with
+      <a href="https://www.ecb.torontomu.ca/~lzhao/">
+        Prof. Lian Zhao</a>.
+    </li>
+    <li>
+      <strong>2014</strong> · PhD in Electrical and Computer Engineering,
+      University of Alberta, supervised by
+      <a href="https://users.aalto.fi/~vorobys1/">
+        Prof. Sergiy Vorobyov</a> and
+      <a href="https://www.ece.ualberta.ca/~hai1/">
+        Prof. Hai Jiang</a>.
+    </li>
+  </ul>
+</details>  
+<!-- <h2 id="short-bio">Academic appointments and background</h2>
 <p>Our work spans cloud and edge computing, industrial Internet of Things (IoT) systems and next-generation wireless networks. We study applications ranging from extended reality to satellite communications.</p>
 <div class="links"><a href="/research/">Research areas</a><a href="/research/#publications">Publications</a><a href="/team/">Research group</a></div>
 <p>I joined Carleton in July 2022. I hold a cross-appointment in the <a href="https://carleton.ca/sce/faculty/#crossappointed">Department of Systems and Computer Engineering at Carleton University</a> (since 2025) and an adjunct appointment in the <a href="https://www.dal.ca/faculty/computerscience/faculty-staff.html">Faculty of Computer Science at Dalhousie University</a> (since 2024).</p>
@@ -39,7 +94,7 @@ redirect_from:
   <li><strong>2017–2019</strong> · NSERC Postdoctoral Fellow, Toronto Metropolitan University, supervised by <a href="https://www.ecb.torontomu.ca/~lzhao/">Prof. Lian Zhao</a>.</li>
   <li><strong>2014</strong> · PhD in Electrical and Computer Engineering, University of Alberta, supervised by <a href="https://users.aalto.fi/~vorobys1/">Prof. Sergiy Vorobyov</a> and <a href="https://www.ece.ualberta.ca/~hai1/">Prof. Hai Jiang</a>.</li>
 </ul>
-</details>
+</details> -->
 <h2 id="news">Group news</h2>
 <ul class="news">
   <li><time datetime="2026-12-20">Dec 20, 2026</time><span>Our paper "Hierarchical and Belief-Driven Decoy Strategies for PPO-Based Autonomous Cyber Defense Agent," first-authored by Aaron Sethi (high school research assistant), has been accepted by IEEE VTC2027-Spring.</span></li>
