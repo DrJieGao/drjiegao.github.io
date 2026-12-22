@@ -16,9 +16,9 @@ redirect_from:
   <p class="role">Assistant Professor, School of Information Technology<br>Faculty of Engineering and Design</p>
   <p class="lead">I study how wireless networks adapt to changing demand. My group uses machine learning and optimization to decide where to process data and how to share limited bandwidth.</p>
   <div class="links">
-    <a href="mailto:{{ site.author.email }}">Email me</a>
     <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>
     <a href="{{ site.author.uri }}">University profile</a>
+    <a href="mailto:{{ site.author.email }}">Email me</a>
   </div>
 </div>
 <img src="/images/gao/Bio_Photo_2024.webp" alt="Portrait of Jie Gao" width="380" height="456" fetchpriority="high" decoding="async">
