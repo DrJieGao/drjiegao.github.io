@@ -14,7 +14,7 @@ redirect_from:
   <p class="kicker">Carleton University · Ottawa, Canada</p>
   <h1>Dr. Jie Gao</h1>
   <p class="role">Assistant Professor, School of Information Technology<br>Faculty of Engineering and Design</p>
-  <p class="lead">I study how wireless networks adapt to changing demand. My group uses machine learning and optimization to decide where to process data and how to share limited bandwidth.</p>
+  <p class="lead">My academic work encompasses teaching in communications and networking, research on machine learning and optimization for networked systems, and professional service to the communications and networking community.</p>
   <div class="links">
     <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>
     <a href="{{ site.author.uri }}">University profile</a>
