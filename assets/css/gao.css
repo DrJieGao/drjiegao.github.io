@@ -71,7 +71,7 @@ button:hover { background:var(--ink) }
 .courses h3,dl,dd { margin:0 }
 dl div { display:flex; justify-content:space-between; gap:1rem }
 dd { font-weight:600; font-variant-numeric:tabular-nums }
-.people article { display:grid; grid-template-columns:5.5rem 1fr; gap:1rem; border-top:1px solid var(--rule); padding-top:1.2rem }
+.people article { display:grid; grid-template-columns:7rem 1fr; gap:1rem; border-top:1px solid var(--rule); padding-top:1.2rem }
 .people img,.people article>span { width:100%; aspect-ratio:1; object-fit:cover; object-position:50% 27%; border-radius:50% }
 .people article>span { display:grid; place-items:center; color:var(--teal); background:var(--wash); font:1.55rem Georgia,serif }
 .people h4 { margin:0; font-size:1.13rem }
@@ -101,7 +101,7 @@ dd { font-weight:600; font-variant-numeric:tabular-nums }
   .links { gap:.45rem 1rem; font-size:.95rem }
   .notice { padding:1rem; margin-top:1.5rem }
   .news li { grid-template-columns:1fr; gap:.3rem }
-  .people article { grid-template-columns:4rem 1fr; gap:.85rem }
+  .people article { grid-template-columns:5rem 1fr; gap:.85rem }
   .gallery { grid-template-columns:1fr }
 }
 @media print {
