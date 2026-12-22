@@ -27,7 +27,7 @@ redirect_from:
   <strong>Graduate positions for 2027</strong>
   <p>Funded master’s and PhD positions in my group for the 2027 intake have been filled. I am not looking for additional graduate students for 2027 and may be unable to respond to every inquiry.</p>
 </aside>
-<h2 id="short-bio">Research and appointments</h2>
+<h2 id="short-bio">Academic appointments and background</h2>
 <p>Our work spans cloud and edge computing, industrial Internet of Things (IoT) systems and next-generation wireless networks. We study applications ranging from extended reality to satellite communications.</p>
 <div class="links"><a href="/research/">Research areas</a><a href="/research/#publications">Publications</a><a href="/team/">Research group</a></div>
 <p>I joined Carleton in July 2022. I hold a cross-appointment in the <a href="https://carleton.ca/sce/faculty/#crossappointed">Department of Systems and Computer Engineering at Carleton University</a> (since 2025) and an adjunct appointment in the <a href="https://www.dal.ca/faculty/computerscience/faculty-staff.html">Faculty of Computer Science at Dalhousie University</a> (since 2024).</p>
