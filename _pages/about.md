@@ -80,6 +80,14 @@ redirect_from:
       <a href="https://www.ece.ualberta.ca/~hai1/">
         Prof. Hai Jiang</a>.
     </li>
+    <li>
+      <strong>2009</strong> · M.Sc. in Electrical and Computer Engineering,
+      University of Alberta, supervised by
+      <a href="https://users.aalto.fi/~vorobys1/">
+        Prof. Sergiy Vorobyov</a> and
+      <a href="https://www.ece.ualberta.ca/~hai1/">
+        Prof. Hai Jiang</a>.
+    </li>
   </ul>
 </details>  
 
