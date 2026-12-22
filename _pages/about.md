@@ -21,7 +21,7 @@ redirect_from:
     <a href="{{ site.author.uri }}">University profile</a>
   </div>
 </div>
-<img src="/images/gao/Bio_Photo_2024.webp" alt="Portrait of Jie Gao" width="475" height="570" fetchpriority="high" decoding="async">
+<img src="/images/gao/Bio_Photo_2024.webp" alt="Portrait of Jie Gao" width="380" height="456" fetchpriority="high" decoding="async">
 </section>
 <aside class="notice" id="open-positions">
   <strong>Graduate positions for 2027</strong>
