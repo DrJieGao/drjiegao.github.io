@@ -14,7 +14,7 @@
   <a class="skip" href="#main">Skip to content</a>
   <header class="top">
     <nav class="wrap" aria-label="Main">
-      <a class="brand" href="/" {% if page.url == '/' %}aria-current="page"{% endif %}>Jie Gao</a>
+      <a class="brand" href="/" {% if page.url == '/' %}aria-current="page"{% endif %}>Home</a>
       <div>
         {% for link in site.data.navigation.main %}
         <a href="{{ link.url }}" {% if page.url == link.url %}aria-current="page"{% endif %}>{{ link.title }}</a>
