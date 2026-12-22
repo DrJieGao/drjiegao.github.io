@@ -122,3 +122,57 @@ dd { font-weight:600; font-variant-numeric:tabular-nums }
 #short-bio + p + .links + p {
   max-width: none;
 }
+/* Minimal academic footer */
+.foot {
+  padding: 1.5rem 0;
+}
+
+.compact-footer .footer-main,
+.compact-footer .footer-meta,
+.compact-footer nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .6rem 1.25rem;
+}
+
+.compact-footer nav {
+  justify-content: flex-start;
+}
+
+.compact-footer a {
+  text-decoration: none;
+}
+
+.compact-footer a:hover,
+.compact-footer a:focus-visible {
+  text-decoration: underline;
+}
+
+.compact-footer .footer-meta {
+  margin-top: .65rem;
+  font-size: .85rem;
+  color: var(--muted);
+}
+
+/* Tablet layout */
+@media (max-width: 48rem) {
+  .compact-footer .footer-main {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* Mobile layout */
+@media (max-width: 32rem) {
+  .compact-footer nav {
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: .25rem 1.5rem;
+  }
+
+  .compact-footer .footer-meta {
+    margin-top: 1rem;
+  }
+}
