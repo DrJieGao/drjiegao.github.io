@@ -12,7 +12,7 @@ redirect_from:
 <section class="hero">
 <div>
   <p class="kicker">Carleton University · Ottawa, Canada</p>
-  <h1>Jie Gao</h1>
+  <h1>Dr. Jie Gao</h1>
   <p class="role">Assistant Professor, School of Information Technology<br>Faculty of Engineering and Design</p>
   <p class="lead">I study how wireless networks adapt to changing demand. My group uses machine learning and optimization to decide where to process data and how to share limited bandwidth.</p>
   <div class="links">
