@@ -35,8 +35,8 @@ redirect_from:
 <summary>Academic background</summary>
 <ul class="rows">
   <li><strong>2020–2022</strong> · Assistant Professor, Department of Electrical and Computer Engineering, Marquette University.</li>
-  <li><strong>2019–2020</strong> · Research Associate, University of Waterloo, with <a href="https://uwaterloo.ca/electrical-computer-engineering/profile/sshen">Prof. Xuemin (Sherman) Shen</a> and <a href="https://uwaterloo.ca/electrical-computer-engineering/profile/wzhuang">Prof. Weihua Zhuang</a>.</li>
-  <li><strong>2017–2019</strong> · NSERC Postdoctoral Fellow, Toronto Metropolitan University, with <a href="https://www.ecb.torontomu.ca/~lzhao/">Prof. Lian Zhao</a>.</li>
+  <li><strong>2019–2020</strong> · Research Associate, University of Waterloo, supervised by <a href="https://uwaterloo.ca/electrical-computer-engineering/profile/sshen">Prof. Xuemin (Sherman) Shen</a> and <a href="https://uwaterloo.ca/electrical-computer-engineering/profile/wzhuang">Prof. Weihua Zhuang</a>.</li>
+  <li><strong>2017–2019</strong> · NSERC Postdoctoral Fellow, Toronto Metropolitan University, supervised by <a href="https://www.ecb.torontomu.ca/~lzhao/">Prof. Lian Zhao</a>.</li>
   <li><strong>2014</strong> · PhD in Electrical and Computer Engineering, University of Alberta, supervised by <a href="https://users.aalto.fi/~vorobys1/">Prof. Sergiy Vorobyov</a> and <a href="https://www.ece.ualberta.ca/~hai1/">Prof. Hai Jiang</a>.</li>
 </ul>
 </details>
