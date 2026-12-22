@@ -25,19 +25,25 @@
   <main id="main" class="wrap" tabindex="-1">
     {{ content }}
   </main>
-  <footer class="foot">
-    <div class="wrap">
-      <a href="#main">Back to top ↑</a>
-      <strong>Jie Gao</strong> · School of Information Technology · Carleton University
-      <div class="links">
-        <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
+ <footer class="foot">
+  <div class="wrap compact-footer">
+    <div class="footer-main">
+      <div>
+        © {{ site.time | date: "%Y" }}
+        <strong>Jie Gao</strong> · Carleton University
+      </div>
+
+      <nav aria-label="Contact and academic profiles">
+        <a href="mailto:{{ site.author.email }}">Email</a>
         <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>
         <a href="{{ site.author.researchgate }}">ResearchGate</a>
         <a href="{{ site.author.uri }}">University profile</a>
-      </div>
-      {% include footer.html %}
-      {% include footer/custom.html %}
+      </nav>
     </div>
-  </footer>
-</body>
-</html>
+
+    <div class="footer-meta">
+      <span>This site uses Microsoft Clarity for analytics.</span>
+      <a href="#main">Back to top ↑</a>
+    </div>
+  </div>
+</footer>
