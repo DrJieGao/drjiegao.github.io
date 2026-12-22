@@ -60,7 +60,7 @@ redirect_from:
     </li>
     <li>
       <strong>2019–2020</strong> · Research Associate,
-      University of Waterloo, with
+      University of Waterloo, supervised by
       <a href="https://uwaterloo.ca/electrical-computer-engineering/profile/sshen">
         Prof. Xuemin (Sherman) Shen</a> and
       <a href="https://uwaterloo.ca/electrical-computer-engineering/profile/wzhuang">
@@ -68,7 +68,7 @@ redirect_from:
     </li>
     <li>
       <strong>2017–2019</strong> · NSERC Postdoctoral Fellow,
-      Toronto Metropolitan University, with
+      Toronto Metropolitan University, supervised by
       <a href="https://www.ecb.torontomu.ca/~lzhao/">
         Prof. Lian Zhao</a>.
     </li>
