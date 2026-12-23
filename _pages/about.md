@@ -94,7 +94,7 @@ redirect_from:
 <h2 id="news">Group news</h2>
 <ul class="news">
   <li><time datetime="2026-12-20">Dec 20, 2026</time><span>Our paper "Hierarchical and Belief-Driven Decoy Strategies for PPO-Based Autonomous Cyber Defense Agent," first-authored by Aaron Sethi (high school research assistant), has been accepted by IEEE VTC2027-Spring.</span></li>
-  <li><time datetime="2026-09-02">Sep 2, 2026</time><span>Cosmas Mwaba defended his master's thesis.</span></li>
+  <li><time datetime="2026-09-02">Sep 2, 2026</time><span>Cosmas Mwaba successfully defended his master's thesis.</span></li>
   <li><time datetime="2026-08-25">Aug 25, 2026</time><span>Our paper "ResLearn-XR: Residual Learning for Network Traffic and Quality-of-Experience-Aware Modeling in Extended Reality," first-authored by Yoga Suhas Kuruba Manjunath, has been accepted by IEEE TCCN.</span></li>
 </ul>
 <details><summary>Earlier news</summary>
