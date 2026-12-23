@@ -27,69 +27,90 @@ redirect_from:
   <strong>Graduate positions for 2027</strong>
   <p>Funded master’s and PhD positions in my group for the 2027 intake have been filled. I am not looking for additional graduate students for 2027 and may be unable to respond to every inquiry.</p>
 </aside>
-<h2 id="short-bio">Academic profile</h2>
 
-<ul class="rows">
+<h2 id="short-bio">Academic profile</h2>
+<ul class="news">
   <li>
-    <strong>Assistant Professor</strong>,
-    <a href="https://carleton.ca/csit/">
-      School of Information Technology</a>,
-    Carleton University (since July 2022)
+    <span>2022–present</span>
+    <span>
+      Assistant Professor,
+      <a href="https://carleton.ca/csit/">School of Information Technology</a>,
+      Carleton University
+    </span>
   </li>
   <li>
-    <strong>Cross-appointment</strong>,
-    <a href="https://carleton.ca/sce/faculty/#crossappointed">
-      Department of Systems and Computer Engineering</a>,
-    Carleton University (since 2025)
+    <span>2025–present</span>
+    <span>
+      Cross-appointment,
+      <a href="https://carleton.ca/sce/faculty/#crossappointed">Department of Systems and Computer Engineering</a>,
+      Carleton University
+    </span>
   </li>
   <li>
-    <strong>Adjunct appointment</strong>,
-    <a href="https://www.dal.ca/faculty/computerscience/faculty-staff.html">
-      Faculty of Computer Science</a>,
-    Dalhousie University (since 2024)
+    <span>2024–present</span>
+    <span>
+      Adjunct appointment,
+      <a href="https://www.dal.ca/faculty/computerscience/faculty-staff.html">Faculty of Computer Science</a>,
+      Dalhousie University
+    </span>
   </li>
 </ul>
 
 <details>
-  <summary>Experience and degrees</summary>
-  <ul class="rows">
+  <summary>Experience and education</summary>
+
+  <ul class="news">
     <li>
-      <strong>2020–2022</strong> · Assistant Professor,
-      Department of Electrical and Computer Engineering,
-      Marquette University.
+      <span>2020–2022</span>
+      <span>
+        Assistant Professor,
+        Department of Electrical and Computer Engineering,
+        Marquette University
+      </span>
     </li>
     <li>
-      <strong>2019–2020</strong> · Research Associate,
-      University of Waterloo, supervised by
-      <a href="https://uwaterloo.ca/electrical-computer-engineering/profile/sshen">
-        Prof. Xuemin (Sherman) Shen</a> and
-      <a href="https://uwaterloo.ca/electrical-computer-engineering/profile/wzhuang">
-        Prof. Weihua Zhuang</a>.
+      <span>2019–2020</span>
+      <span>
+        Research Associate, University of Waterloo,
+        supervised by
+        <a href="https://uwaterloo.ca/electrical-computer-engineering/profile/sshen">Prof. Xuemin (Sherman) Shen</a>
+        and
+        <a href="https://uwaterloo.ca/electrical-computer-engineering/profile/wzhuang">Prof. Weihua Zhuang</a>
+      </span>
     </li>
     <li>
-      <strong>2017–2019</strong> · NSERC Postdoctoral Fellow,
-      Toronto Metropolitan University, supervised by
-      <a href="https://www.ecb.torontomu.ca/~lzhao/">
-        Prof. Lian Zhao</a>.
+      <span>2017–2019</span>
+      <span>
+        NSERC Postdoctoral Fellow,
+        Toronto Metropolitan University,
+        supervised by
+        <a href="https://www.ecb.torontomu.ca/~lzhao/">Prof. Lian Zhao</a>
+      </span>
     </li>
     <li>
-      <strong>2014</strong> · PhD in Electrical and Computer Engineering,
-      University of Alberta, supervised by
-      <a href="https://users.aalto.fi/~vorobys1/">
-        Prof. Sergiy Vorobyov</a> and
-      <a href="https://www.ece.ualberta.ca/~hai1/">
-        Prof. Hai Jiang</a>.
+      <span>2014</span>
+      <span>
+        PhD in Electrical and Computer Engineering,
+        University of Alberta,
+        supervised by
+        <a href="https://users.aalto.fi/~vorobys1/">Prof. Sergiy Vorobyov</a>
+        and
+        <a href="https://www.ece.ualberta.ca/~hai1/">Prof. Hai Jiang</a>
+      </span>
     </li>
     <li>
-      <strong>2009</strong> · M.Sc. in Electrical and Computer Engineering,
-      University of Alberta, supervised by
-      <a href="https://users.aalto.fi/~vorobys1/">
-        Prof. Sergiy Vorobyov</a> and
-      <a href="https://www.ece.ualberta.ca/~hai1/">
-        Prof. Hai Jiang</a>.
+      <span>2009</span>
+      <span>
+        MSc in Electrical and Computer Engineering,
+        University of Alberta,
+        supervised by
+        <a href="https://users.aalto.fi/~vorobys1/">Prof. Sergiy Vorobyov</a>
+        and
+        <a href="https://www.ece.ualberta.ca/~hai1/">Prof. Hai Jiang</a>
+      </span>
     </li>
   </ul>
-</details>  
+</details>
 
 <h2 id="news">Group news</h2>
 <ul class="news">
