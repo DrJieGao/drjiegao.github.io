@@ -131,6 +131,6 @@ redirect_from:
   <li>Senior Member, IEEE</li>
   <li>Member, IEEE Communications Society</li>
   <li>Member, IEEE Vehicular Technology Society</li>
-  <li>Member, IEEE Sensors Council</li>
+  <!-- <li>Member, IEEE Sensors Council</li> -->
 </ul>
 </div>
