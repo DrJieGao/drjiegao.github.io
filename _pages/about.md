@@ -131,10 +131,10 @@ redirect_from:
   <li><span>2018</span><span>IEEE Transactions on Vehicular Technology Top Reviewer Award</span></li>
 </ul>
 <details><summary>Award certificates</summary><div class="gallery ">
-<figure><a href="/images/OJVTAwardCertificate.jpg"><img src="/images/gao/OJVTAwardCertificate.webp" alt="" width="740" height="522" loading="lazy" decoding="async"><span>IEEE VTS OJVT Best Paper Award 2025</span></a></figure>
-<figure><a href="/images/Award_IEEEBestLandTransportation2024.jpg"><img src="/images/gao/Award_IEEEBestLandTransportation2024.webp" alt="" width="740" height="573" loading="lazy" decoding="async"><span>IEEE Best Land Transportation Paper Award 2024</span></a></figure>
-<figure><a href="/images/Award_IEEEService2024.jpg"><img src="/images/gao/Award_IEEEService2024.webp" alt="" width="740" height="528" loading="lazy" decoding="async"><span>IEEE SmartWorld Congress Outstanding Service Award 2024</span></a></figure>
-<figure><a href="/images/Award_OJCOMSBestEditor2024.png"><img src="/images/gao/Award_OJCOMSBestEditor2024.webp" alt="" width="740" height="571" loading="lazy" decoding="async"><span>IEEE Open Journal of the Communications Society Best Editor Award 2024</span></a></figure>
+<figure><a href="/images/OJVTAwardCertificate.jpg"><img src="/images/gao/OJVTAwardCertificate.webp" alt="IEEE VTS OJVT Best Paper Award 2025" width="740" height="522" loading="lazy" decoding="async"></a></figure>
+<figure><a href="/images/Award_IEEEBestLandTransportation2024.jpg"><img src="/images/gao/Award_IEEEBestLandTransportation2024.webp" alt="IEEE Best Land Transportation Paper Award 2024" width="740" height="573" loading="lazy" decoding="async"></a></figure>
+<figure><a href="/images/Award_IEEEService2024.jpg"><img src="/images/gao/Award_IEEEService2024.webp" alt="IEEE SmartWorld Congress Outstanding Service Award 2024" width="740" height="528" loading="lazy" decoding="async"></a></figure>
+<figure><a href="/images/Award_OJCOMSBestEditor2024.png"><img src="/images/gao/Award_OJCOMSBestEditor2024.webp" alt="IEEE Open Journal of the Communications Society Best Editor Award 2024" width="740" height="571" loading="lazy" decoding="async"></a></figure>
 </div>
 </details>
 <h2 id="professional-membership">Professional memberships</h2>
