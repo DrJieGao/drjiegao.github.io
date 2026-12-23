@@ -51,7 +51,7 @@ redirect_from:
 </ul>
 
 <details>
-  <summary>Experience and education background</summary>
+  <summary>Experience and degrees</summary>
   <ul class="rows">
     <li>
       <strong>2020–2022</strong> · Assistant Professor,
