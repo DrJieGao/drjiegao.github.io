@@ -1,100 +1,352 @@
 ---
 layout: academic
 title: "Professional service"
-excerpt: "Journal editing, IEEE society service, conference and workshop organization, panels, technical program committees and peer review."
+excerpt: "Journal editing, IEEE service, conference and workshop organization, symposium and track roles, panels, program committees, and peer review."
 permalink: /service/
 ---
 
-<div class="content">
+<style>
+  /* Local to Service. Fonts and colours follow the site's academic layout. */
+  .jg-service .jumps { justify-content: space-between; gap: .6rem 1rem; }
+  .jg-service .jumps { margin-bottom: 0; }
+  .jg-service .jumps a { text-decoration: none; }
+  .jg-service .jumps a:hover, .jg-service .jumps a:focus-visible { text-decoration: underline; }
+  .jg-service .sv-list { list-style: none; margin: 0; padding: 0; }
+  .jg-service .sv-list > li {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: baseline;
+    gap: .24rem 1.75rem;
+    padding: 1rem 0;
+    line-height: 1.45;
+    border-top: 1px solid var(--rule);
+    break-inside: avoid;
+  }
+  .jg-service .sv-role {
+    color: var(--teal);
+    font-size: .82rem;
+    font-weight: 700;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+  }
+  .jg-service .sv-title { grid-column: 1; font-size: 1.1rem; font-weight: 650; color: var(--ink); text-wrap: balance; }
+  .jg-service .sv-title a { color: var(--teal); font-weight: 600; text-decoration-color: #8bb9b2; }
+  .jg-service .sv-title a:hover, .jg-service .sv-title a:focus-visible { color: var(--accent); text-decoration-color: currentColor; }
+  .jg-service .sv-meta {
+    grid-column: 2;
+    grid-row: 1 / 3;
+    align-self: start;
+    text-align: right;
+    color: var(--muted);
+    font-size: .96rem;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+  }
+  .jg-service .sv-meta span { display: block; margin-top: .32rem; font-weight: 400; }
+  .jg-service .sv-host { grid-column: 1; color: var(--muted); font-size: .98rem; }
+  .jg-service .sv-note { color: var(--muted); font-size: .96rem; max-width: none; margin: -.3rem 0 1.1rem; }
+  .jg-service .sv-compact li { padding: .78rem 0; }
+  .jg-service .sv-compact .sv-meta { grid-row: 1; }
+  .jg-service .sv-compact .sv-title { font-size: 1rem; font-weight: 400; }
+  .jg-service .compact { font-size: 1rem; }
+  .jg-service .compact li { padding-block: .36rem; }
+  .jg-service .covers { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.65rem 2rem; }
+  .jg-service .covers img { aspect-ratio: 4 / 3; background: white; object-fit: contain; }
+  .jg-service figcaption { text-align: center; color: var(--muted); }
+  .jg-service .sv-heading { display: flex; align-items: baseline; justify-content: space-between; gap: .75rem; }
+  .jg-service .sv-heading h2 { margin-top: 2.25rem; }
+  .jg-service .sv-heading a { font-size: .9rem; white-space: nowrap; text-decoration: none; }
+  .jg-service .sv-heading a:hover { text-decoration: underline; }
+  @media (max-width: 57rem) {
+    .jg-service .jumps { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); }
+  }
+  @media (max-width: 42rem) {
+    .jg-service .jumps { grid-template-columns: repeat(2,minmax(0,1fr)); }
+    .jg-service .sv-list > li { grid-template-columns: 1fr; gap: .3rem; }
+    .jg-service .sv-list .sv-meta { grid-column: 1; grid-row: auto; text-align: left; font-size: .91rem; }
+    .jg-service .sv-meta span { display: inline; }
+    .jg-service .sv-meta span::before { content: " · "; }
+    .jg-service .sv-title { font-size: 1.05rem; }
+    .jg-service .sv-heading h2 { text-wrap: balance; }
+    .jg-service .sv-role { font-size: .76rem; }
+    .jg-service .sv-host { font-size: .95rem; }
+    .jg-service .compact { columns: 1; }
+    .jg-service .covers { grid-template-columns: 1fr; }
+  }
+  @media print {
+    .jg-service .sv-heading a { display: none; }
+    .jg-service .sv-list > li { padding: .55rem 0; }
+  }
+</style>
+
+<div class="content jg-service">
 <h1>Professional service</h1>
-<nav class="links jumps" aria-label="On this page">
+<nav class="links jumps" id="service-index" aria-label="On this page">
   <a href="#editing">Journal editing</a>
   <a href="#ieee">IEEE service</a>
   <a href="#conferences">Conferences</a>
   <a href="#workshops">Workshops</a>
   <a href="#tracks">Tracks</a>
   <a href="#panels">Panels</a>
-  <a href="#tpc">Program committees</a>
+  <a href="#tpc">Committees</a>
   <a href="#reviewing">Reviewing</a>
 </nav>
-<h2 id="editing">Journal Editing</h2>
-<ul class="rows">
-  <li><strong>Lead Editor</strong>, <a href="https://vtsociety.org/publication/vehicular-technology-section-within-ieee-access"> <em>Vehicular Technology Society Section in IEEE Access</em></a>, 2022–present</li>
-  <li><strong>Associate Editor</strong>, <a href="https://www.comsoc.org/publications/journals/ieee-tccn"> <em>IEEE Transactions on Cognitive Communications and Networking</em></a>, 2025–present</li>
-  <li><strong>Associate Editor</strong>, <a href="https://link.springer.com/journal/12083"> <em>Peer-to-Peer Networking and Applications</em></a>, Springer, 2020–present</li>
-  <li><strong>Associate Editor</strong>, <a href="https://www.comsoc.org/publications/journals/ieee-ojcoms"> <em>IEEE Open Journal of the Communications Society</em></a>, 2023–2025</li>
-  <li><strong>Lead Guest Editor</strong>, Special Issue on <a href="https://www.mdpi.com/journal/sensors/special_issues/8S85R43J24"> <em>Advances and Applications of Machine Learning for Wireless Communications and Networking</em></a>, <em>Sensors</em>, MDPI, 2022</li>
+
+<div class="sv-heading"><h2 id="editing">Journal editing</h2></div>
+<ul class="sv-list">
+  <li>
+    <span class="sv-role">Lead Editor</span>
+    <span class="sv-title"><a href="https://vtsociety.org/publication/vehicular-technology-section-within-ieee-access">IEEE Access</a> · Vehicular Technology Section</span>
+    <span class="sv-meta">2022–present</span>
+  </li>
+  <li>
+    <span class="sv-role">Associate Editor</span>
+    <span class="sv-title"><a href="https://www.comsoc.org/publications/journals/ieee-tccn">IEEE Transactions on Cognitive Communications and Networking</a></span>
+    <span class="sv-meta">2025–present</span>
+  </li>
+  <li>
+    <span class="sv-role">Associate Editor</span>
+    <span class="sv-title"><a href="https://link.springer.com/journal/12083">Peer-to-Peer Networking and Applications</a></span>
+    <span class="sv-meta">2020–present</span>
+  </li>
+  <li>
+    <span class="sv-role">Associate Editor</span>
+    <span class="sv-title"><a href="https://www.comsoc.org/publications/journals/ieee-ojcoms">IEEE Open Journal of the Communications Society</a></span>
+    <span class="sv-meta">2023–2025</span>
+  </li>
+  <li>
+    <span class="sv-role">Lead Guest Editor</span>
+    <span class="sv-title"><a href="https://www.mdpi.com/journal/sensors/special_issues/8S85R43J24">Advances and Applications of Machine Learning for Wireless Communications and Networking</a></span>
+    <span class="sv-host">Special issue of Sensors, MDPI</span>
+    <span class="sv-meta">2022</span>
+  </li>
 </ul>
-<h2 id="ieee">IEEE Society Service</h2>
-<ul class="rows">
-  <li><strong>Committee Member</strong>, <em>IEEE Vehicular Technology Society Publications Committee</em>, 2026</li>
-  <li><strong>Educational Services Co-Coordinator</strong>, <em>IEEE Communications Society Next-Generation Networking and Internet (NGNI) Technical Committee</em>, 2026–present</li>
-  <li><strong>IEEE Sensors Council Representative</strong>, <em>IEEE Vehicular Technology Society</em>, 2024–present</li>
-  <li><strong>Young Professional Ambassador</strong>, <em>IEEE Vehicular Technology Society</em>, 2024</li>
+
+<div class="sv-heading"><h2 id="ieee">IEEE society service</h2><a href="#service-index" aria-label="Back to service sections">Sections ↑</a></div>
+<ul class="sv-list">
+  <li>
+    <span class="sv-role">Committee Member</span>
+    <span class="sv-title">IEEE Vehicular Technology Society Publications Committee</span>
+    <span class="sv-meta">2026</span>
+  </li>
+  <li>
+    <span class="sv-role">Educational Services Co-Coordinator</span>
+    <span class="sv-title">Next-Generation Networking and Internet (NGNI) Technical Committee</span>
+    <span class="sv-host">IEEE Communications Society</span>
+    <span class="sv-meta">2026–present</span>
+  </li>
+  <li>
+    <span class="sv-role">IEEE Sensors Council Representative</span>
+    <span class="sv-title">IEEE Vehicular Technology Society</span>
+    <span class="sv-meta">2024–present</span>
+  </li>
+  <li>
+    <span class="sv-role">Young Professional Ambassador</span>
+    <span class="sv-title">IEEE Vehicular Technology Society</span>
+    <span class="sv-meta">2024–present</span>
+  </li>
 </ul>
-<h2 id="leadership">Conference and Workshop Leadership</h2>
-<h3 id="conferences">Conference Organization</h3>
-<ul class="rows">
-  <li><strong>Publicity Co-Chair</strong>, <em>IEEE International Symposium on Dynamic Spectrum Access Networks (DySPAN)</em>, 2027</li>
-  <li><strong>Poster and Project Co-Chair</strong>, <em>40th Annual IEEE Canadian Conference on Electrical and Computer Engineering (CCECE)</em>, 2027</li>
-  <li><strong>TPC and Publicity Co-Chair</strong>, <em>IEEE 102nd Vehicular Technology Conference (VTC-Fall)</em>, 2025</li>
-  <li><strong>Publicity Co-Chair</strong>, <em>IEEE International Conference on Metaverse Computing, Networking and Applications (MetaCom)</em>, 2023</li>
-  <li><strong>Publication Co-Chair</strong>, <em>7th ACM/IEEE International Conference on Internet of Things Design and Implementation (IoTDI)</em>, 2022</li>
+
+<div id="leadership">
+<div class="sv-heading"><h2 id="conferences">Conference organization</h2><a href="#service-index" aria-label="Back to service sections">Sections ↑</a></div>
+<ul class="sv-list">
+  <li>
+    <span class="sv-role">Posters and Projects Co-Chair</span>
+    <span class="sv-title">40th IEEE Canadian Conference on Electrical and Computer Engineering (CCECE)</span>
+    <span class="sv-meta">May 23–26, 2027<span>Toronto, Canada</span></span>
+  </li>
+  <li>
+    <span class="sv-role">Publicity Co-Chair</span>
+    <span class="sv-title">IEEE International Symposium on Dynamic Spectrum Access Networks (DySPAN)</span>
+    <span class="sv-meta">May 17–20, 2027<span>Ottawa, Canada</span></span>
+  </li>
+  <li>
+    <span class="sv-role">Technical Program and Publicity Co-Chair</span>
+    <span class="sv-title">IEEE 102nd Vehicular Technology Conference (VTC-Fall)</span>
+    <span class="sv-meta">Oct 19–22, 2025<span>Chengdu, China</span></span>
+  </li>
+  <li>
+    <span class="sv-role">Publicity Co-Chair</span>
+    <span class="sv-title">IEEE International Conference on Metaverse Computing, Networking and Applications (MetaCom)</span>
+    <span class="sv-meta">Jun 26–28, 2023<span>Kyoto, Japan</span></span>
+  </li>
+  <li>
+    <span class="sv-role">Publication Co-Chair</span>
+    <span class="sv-title">7th ACM/IEEE Conference on Internet of Things Design and Implementation (IoTDI)</span>
+    <span class="sv-meta">May 4–6, 2022<span>Milan, Italy</span></span>
+  </li>
 </ul>
-<h3 id="workshops">Workshop Organization</h3>
-<ul class="rows">
-  <li><strong>Publicity Co-Chair</strong>, <em>Workshop on Intelligent Cloud Computing and Networking</em>, IEEE International Conference on Computer Communications (INFOCOM), 2027</li>
-  <li><strong>Co-Chair</strong>, <em>IEEE TCCN Workshop on Cognitive Communications and Intelligent Networking</em>, 2026</li>
-  <li><strong>Co-Chair</strong>, <em>Workshop on Communication, Computing, Intelligence and Control in the 6G IoT-Edge-Cloud Continuum</em>, IEEE International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC), 2026</li>
-  <li><strong>Publicity Co-Chair</strong>, <em>Workshop on Synergizing Digital Twins and Pervasive Intelligence for Next-Generation IoT/IoV</em>, IEEE Vehicular Technology Conference (VTC-Spring), 2026</li>
-  <li><strong>Publicity Co-Chair</strong>, <em>Workshop on Intelligent Cloud Computing and Networking</em>, IEEE International Conference on Computer Communications (INFOCOM), 2026</li>
-  <li><strong>Publicity Co-Chair</strong>, <em>Workshop on the Interplay of Digital Twins and Artificial Intelligence for Next-Generation IoT</em>, IEEE Global Communications Conference (GLOBECOM), 2025</li>
-  <li><strong>Publicity Co-Chair</strong>, <em>Workshop on Digital Twin and Pervasive Intelligence for Sensing, Communication, and Computing in Next-Generation Wireless Systems</em>, IEEE International Conference on Mobile Ad-Hoc and Smart Systems (MASS), 2025</li>
-  <li><strong>Co-Chair</strong>, <em>Workshop on Intelligence-Native and Cooperation-Native RAN for 6G</em>, IEEE/CIC International Conference on Communications in China (ICCC), 2024</li>
-  <li><strong>Panel Co-Chair</strong>, <em>Leaders of Tomorrow Workshop</em>, IEEE Toronto Section, 2024</li>
-  <li><strong>Award Co-Chair</strong>, <em>IEEE ComSoc Frontier Networking Symposium</em>, 2023</li>
-  <li><strong>TPC Co-Chair</strong>, <em>Workshop on Pervasive Network Intelligence for 6G Networks</em>, IEEE International Conference on Computer Communications (INFOCOM), 2023</li>
-  <li><strong>Co-Chair</strong>, <em>Workshop on Emerging Radio Access Network (RAN) Technologies</em>, IEEE/CIC International Conference on Communications in China (ICCC), 2022</li>
-  <li><strong>Lead Co-Chair</strong>, <em>Workshop on Autonomous Vehicular Networking</em>, IEEE Vehicular Technology Conference (VTC-Fall), 2021</li>
+
+<div class="sv-heading"><h2 id="workshops">Workshop organization</h2><a href="#service-index" aria-label="Back to service sections">Sections ↑</a></div>
+<ul class="sv-list">
+  <li>
+    <span class="sv-role">Publicity Co-Chair</span>
+    <span class="sv-title">Workshop on Intelligent Cloud Computing and Networking</span>
+    <span class="sv-host">IEEE International Conference on Computer Communications (INFOCOM)</span>
+    <span class="sv-meta">May 24, 2027<span>Honolulu, USA</span></span>
+  </li>
+  <li>
+    <span class="sv-role">Co-Chair</span>
+    <span class="sv-title">IEEE TCCN Workshop on Cognitive Communications and Intelligent Networking</span>
+    <span class="sv-meta">Oct 2–3, 2026<span>Waterloo, Canada</span></span>
+  </li>
+  <li>
+    <span class="sv-role">Co-Chair</span>
+    <span class="sv-title">Workshop on Communication, Computing, Intelligence and Control in the 6G IoT–Edge–Cloud Continuum</span>
+    <span class="sv-host">IEEE International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC)</span>
+    <span class="sv-meta">Sep 4, 2026<span>Singapore</span></span>
+  </li>
+  <li>
+    <span class="sv-role">Publicity Co-Chair</span>
+    <span class="sv-title">Workshop on Synergizing Digital Twins and Pervasive Intelligence for Next-Generation IoT/IoV</span>
+    <span class="sv-host">IEEE Vehicular Technology Conference (VTC-Spring)</span>
+    <span class="sv-meta">Jun 9, 2026<span>Nice, France</span></span>
+  </li>
+  <li>
+    <span class="sv-role">Publicity Co-Chair</span>
+    <span class="sv-title">Workshop on Intelligent Cloud Computing and Networking</span>
+    <span class="sv-host">IEEE International Conference on Computer Communications (INFOCOM)</span>
+    <span class="sv-meta">May 18, 2026<span>Tokyo, Japan</span></span>
+  </li>
+  <li>
+    <span class="sv-role">Publicity Co-Chair</span>
+    <span class="sv-title">Workshop on the Interplay of Digital Twins and Artificial Intelligence for Next-Generation IoT</span>
+    <span class="sv-host">IEEE Global Communications Conference (GLOBECOM)</span>
+    <span class="sv-meta">Dec 12, 2025<span>Taipei, Taiwan</span></span>
+  </li>
+  <li>
+    <span class="sv-role">Publicity Co-Chair</span>
+    <span class="sv-title">Workshop on Digital Twin and Pervasive Intelligence for Sensing, Communication, and Computing in Next-Generation Wireless Systems</span>
+    <span class="sv-host">IEEE International Conference on Mobile Ad Hoc and Smart Systems (MASS)</span>
+    <span class="sv-meta">Oct 8, 2025<span>Chicago, USA</span></span>
+  </li>
+  <li>
+    <span class="sv-role">Co-Chair</span>
+    <span class="sv-title">Workshop on Intelligence-Native and Cooperation-Native RAN for 6G</span>
+    <span class="sv-host">IEEE/CIC International Conference on Communications in China (ICCC)</span>
+    <span class="sv-meta">Aug 7, 2024<span>Hangzhou, China</span></span>
+  </li>
+  <li>
+    <span class="sv-role">Panel Co-Chair</span>
+    <span class="sv-title">Leaders of Tomorrow Workshop</span>
+    <span class="sv-host">IEEE Toronto Section</span>
+    <span class="sv-meta">Jun 7, 2024<span>Toronto, Canada</span></span>
+  </li>
+  <li>
+    <span class="sv-role">Award Co-Chair</span>
+    <span class="sv-title">IEEE Communications Society Frontier Networking Symposium</span>
+    <span class="sv-host">IEEE International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC)</span>
+    <span class="sv-meta">Sep 5, 2023<span>Toronto, Canada</span></span>
+  </li>
+  <li>
+    <span class="sv-role">Technical Program Co-Chair</span>
+    <span class="sv-title">Workshop on Pervasive Network Intelligence for 6G Networks</span>
+    <span class="sv-host">IEEE International Conference on Computer Communications (INFOCOM)</span>
+    <span class="sv-meta">May 20, 2023<span>Virtual</span></span>
+  </li>
+  <li>
+    <span class="sv-role">Co-Chair</span>
+    <span class="sv-title">2nd Workshop on Emerging Radio Access Network (ERAN) Technologies for B5G/6G</span>
+    <span class="sv-host">IEEE/CIC International Conference on Communications in China (ICCC)</span>
+    <span class="sv-meta">Aug 11, 2022<span>Foshan, China</span></span>
+  </li>
+  <li>
+    <span class="sv-role">Lead Co-Chair</span>
+    <span class="sv-title">Workshop on Autonomous Vehicular Networking</span>
+    <span class="sv-host">IEEE Vehicular Technology Conference (VTC-Fall)</span>
+    <span class="sv-meta">Sep 27, 2021<span>Virtual</span></span>
+  </li>
 </ul>
-<h3 id="tracks">Symposium and Track Chairs</h3>
-<ul class="rows">
-  <li><strong>Chair</strong>, <em>SAC–Backhaul/Fronthaul Communications</em>, IEEE Global Communications Conference (GLOBECOM), 2024</li>
-  <li><strong>Co-Chair</strong>, <em>Electric Vehicles, Vehicular Electronics, and Intelligent Transportation Track</em>, IEEE Vehicular Technology Conference (VTC-Spring), 2024</li>
-  <li><strong>Co-Chair</strong>, <em>Emerging Technologies, 5G and Beyond Track</em>, IEEE Vehicular Technology Conference (VTC-Fall), 2023</li>
-  <li><strong>Co-Chair</strong>, <em>AI for Network and Network for AI Symposium</em>, IEEE/CIC International Conference on Communications in China (ICCC), 2023</li>
+
+<div class="sv-heading"><h2 id="tracks">Symposium and track chairs</h2><a href="#service-index" aria-label="Back to service sections">Sections ↑</a></div>
+<p class="sv-note">Dates refer to the host conferences.</p>
+<ul class="sv-list">
+  <li>
+    <span class="sv-role">Chair</span>
+    <span class="sv-title">Selected Areas in Communications (SAC): Backhaul/Fronthaul Communications</span>
+    <span class="sv-host">IEEE Global Communications Conference (GLOBECOM)</span>
+    <span class="sv-meta">Dec 8–12, 2024<span>Cape Town, South Africa</span></span>
+  </li>
+  <li>
+    <span class="sv-role">Co-Chair</span>
+    <span class="sv-title">Electric Vehicles, Vehicular Electronics, and Intelligent Transportation Track</span>
+    <span class="sv-host">IEEE Vehicular Technology Conference (VTC-Spring)</span>
+    <span class="sv-meta">Jun 24–27, 2024<span>Singapore</span></span>
+  </li>
+  <li>
+    <span class="sv-role">Co-Chair</span>
+    <span class="sv-title">Emerging Technologies, 5G and Beyond Track</span>
+    <span class="sv-host">IEEE Vehicular Technology Conference (VTC-Fall)</span>
+    <span class="sv-meta">Oct 10–13, 2023<span>Hong Kong, China</span></span>
+  </li>
+  <li>
+    <span class="sv-role">Co-Chair</span>
+    <span class="sv-title">Network-for-AI and AI-for-Network Symposium</span>
+    <span class="sv-host">IEEE/CIC International Conference on Communications in China (ICCC)</span>
+    <span class="sv-meta">Aug 10–12, 2023<span>Dalian, China</span></span>
+  </li>
 </ul>
-<h2 id="panels">Panel Activities</h2>
-<h3 id="panelist">Panelist</h3>
-<ul class="rows">
-  <li><em>What the Future: 6G</em>, Intelligent Transportation Systems Canada Annual Conference &amp; Expo, Ottawa, Canada, May 2025</li>
-  <li><em>Transition from Academia to Industry</em>, IEEE Women in Engineering (WIE) Ottawa, Ottawa, Canada, March 2025</li>
-  <li><em>Leadership in AI and IoT</em>, IEEE World Forum on Internet of Things (WF-IoT), IEEE Young Professionals (YP) Ottawa Section, Ottawa, Canada, November 2024</li>
-  <li><em>On the Challenges and Opportunities of Space Networks</em>, 6GSatComNet’24 Workshop, IEEE International Conference on Communications (ICC), Denver, USA, June 2024</li>
+</div>
+
+<div class="sv-heading"><h2 id="panels">Panels</h2><a href="#service-index" aria-label="Back to service sections">Sections ↑</a></div>
+<ul class="sv-list">
+  <li id="moderator">
+    <span class="sv-role">Moderator</span>
+    <span class="sv-title">Synergy Triangle: 6G, NTN, AI</span>
+    <span class="sv-host">CAE–ISED International Workshop on Future Networks</span>
+    <span class="sv-meta">May 5, 2026<span>Ottawa, Canada</span></span>
+  </li>
+  <li id="panelist">
+    <span class="sv-role">Panelist</span>
+    <span class="sv-title">What the Future: 6G</span>
+    <span class="sv-host">Intelligent Transportation Systems Canada Annual Conference &amp; Expo</span>
+    <span class="sv-meta">May 22, 2025<span>Ottawa, Canada</span></span>
+  </li>
+  <li>
+    <span class="sv-role">Panelist</span>
+    <span class="sv-title">Transition from Academia to Industry</span>
+    <span class="sv-host">IEEE Women in Engineering (WIE) Ottawa</span>
+    <span class="sv-meta">Mar 27, 2025<span>Ottawa, Canada</span></span>
+  </li>
+  <li>
+    <span class="sv-role">Panelist</span>
+    <span class="sv-title">Leadership in AI and IoT</span>
+    <span class="sv-host">IEEE World Forum on Internet of Things (WF-IoT) · IEEE Young Professionals, Ottawa Section</span>
+    <span class="sv-meta">Nov 13, 2024<span>Ottawa, Canada</span></span>
+  </li>
+  <li>
+    <span class="sv-role">Panelist</span>
+    <span class="sv-title">On the Challenges and Opportunities of Space Networks</span>
+    <span class="sv-host">6GSatComNet Workshop · IEEE International Conference on Communications (ICC)</span>
+    <span class="sv-meta">Jun 13, 2024<span>Denver, USA</span></span>
+  </li>
+  <li>
+    <span class="sv-role">Moderator</span>
+    <span class="sv-title">Succeed in Professional Careers in the IT/Engineering Industry</span>
+    <span class="sv-host">Leaders of Tomorrow Workshop · IEEE Toronto Section</span>
+    <span class="sv-meta">Jun 7, 2024<span>Toronto, Canada</span></span>
+  </li>
 </ul>
-<h3 id="moderator">Panel Moderator</h3>
-<ul class="rows">
-  <li><em>Synergy Triangle: 6G, NTN, AI</em>, CAE–ISED International Workshop on Future Networks, Ottawa, Canada, May 2026</li>
-  <li><em>Succeed in Professional Careers in the IT/Engineering Industry</em>, Leaders of Tomorrow Workshop, IEEE Toronto Section, Toronto, Canada, June 2024</li>
+
+<div class="sv-heading"><h2 id="tpc">Technical program committees</h2><a href="#service-index" aria-label="Back to service sections">Sections ↑</a></div>
+<ul class="sv-list sv-compact">
+  <li><span class="sv-title">IEEE Global Communications Conference (GLOBECOM)</span><span class="sv-meta">2025–2026</span></li>
+  <li><span class="sv-title">IEEE International Conference on Privacy, Security, and Trust (PST)</span><span class="sv-meta">2025</span></li>
+  <li><span class="sv-title">IEEE Vehicular Technology Conference (VTC)</span><span class="sv-meta">2020–2024</span></li>
+  <li><span class="sv-title">IEEE International Conference on Communications (ICC)</span><span class="sv-meta">2018–2023</span></li>
+  <li><span class="sv-title">IEEE Wireless Communications and Networking Conference (WCNC)</span><span class="sv-meta">2019–2023</span></li>
+  <li><span class="sv-title">IEEE International Symposium on Image and Signal Processing and Analysis (ISPA)</span><span class="sv-meta">2023</span></li>
+  <li><span class="sv-title">IEEE International Conference on Sustainable Communication Networks</span><span class="sv-meta">2023</span></li>
+  <li><span class="sv-title">IEEE Middle East and North Africa Communications Conference (MENACOMM)</span><span class="sv-meta">2019, 2022</span></li>
+  <li><span class="sv-title">IEEE/CIC International Conference on Communications in China (ICCC)</span><span class="sv-meta">2022</span></li>
+  <li><span class="sv-title">International Conference on Communications, Signal Processing, and Their Applications (ICCSPA)</span><span class="sv-meta">2022</span></li>
+  <li><span class="sv-title">IEEE International Workshop on Computer-Aided Modeling and Design of Communication Links and Networks (CAMAD)</span><span class="sv-meta">2022</span></li>
+  <li><span class="sv-title">IEEE Conference on Standards for Communications and Networking (CSCN)</span><span class="sv-meta">2022</span></li>
+  <li><span class="sv-title">International Conference on Artificial Intelligence and Big Data Analytics (ICAIBDA)</span><span class="sv-meta">2021</span></li>
+  <li><span class="sv-title">International Conference on Innovation and Intelligence for Informatics, Computing, and Technologies (3ICT)</span><span class="sv-meta">2020</span></li>
 </ul>
-<h2 id="tpc">Technical Program Committee Membership</h2>
-<ul class="rows">
-  <li><em>IEEE Global Communications Conference (GLOBECOM)</em>, 2025–2026</li>
-  <li><em>IEEE International Conference on Privacy, Security, and Trust (PST)</em>, 2025</li>
-  <li><em>IEEE Vehicular Technology Conference (VTC)</em>, 2020–2024</li>
-  <li><em>IEEE International Conference on Communications (ICC)</em>, 2018–2023</li>
-  <li><em>IEEE Wireless Communications and Networking Conference (WCNC)</em>, 2019–2023</li>
-  <li><em>IEEE International Symposium on Image and Signal Processing and Analysis (ISPA)</em>, 2023</li>
-  <li><em>IEEE International Conference on Sustainable Communication Networks</em>, 2023</li>
-  <li><em>IEEE Middle East and North Africa Communications Conference (MENACOMM)</em>, 2019, 2022</li>
-  <li><em>IEEE/CIC International Conference on Communications in China (ICCC)</em>, 2022</li>
-  <li><em>International Conference on Communications, Signal Processing, and Their Applications (ICCSPA)</em>, 2022</li>
-  <li><em>IEEE International Workshop on Computer-Aided Modeling and Design of Communication Links and Networks (CAMAD)</em>, 2022</li>
-  <li><em>IEEE Conference on Standards for Communications and Networking (CSCN)</em>, 2022</li>
-  <li><em>International Conference on Artificial Intelligence and Big Data Analytics (ICAIBDA)</em>, 2021</li>
-  <li><em>International Conference on Innovation and Intelligence for Informatics, Computing, and Technologies (3ICT)</em>, 2020</li>
-</ul>
-<h2 id="reviewing">Journal and Magazine Reviewing</h2>
+
+<div class="sv-heading"><h2 id="reviewing">Journal and magazine reviewing</h2><a href="#service-index" aria-label="Back to service sections">Sections ↑</a></div>
 <ul class="compact">
   <li><em>IEEE Transactions on Wireless Communications</em></li>
   <li><em>IEEE Transactions on Mobile Computing</em></li>
@@ -109,11 +361,11 @@ permalink: /service/
   <li><em>IEEE Wireless Communications</em></li>
   <li><em>IEEE Communications Letters</em></li>
 </ul>
-<details><summary>Service certificates</summary><div class="gallery">
-<figure><a href="/images/VTSYPAmbassador.png"><img src="/images/gao/VTSYPAmbassador.webp" alt="IEEE VTS Young Professional Ambassador" width="740" height="569" loading="lazy" decoding="async"></a><figcaption>IEEE VTS Young Professional Ambassador</figcaption></figure>
-<figure><a href="/images/Certificate_MetaCom2023.png"><img src="/images/gao/Certificate_MetaCom2023.webp" alt="IEEE MetaCom 2023" width="740" height="525" loading="lazy" decoding="async"></a><figcaption>IEEE MetaCom 2023</figcaption></figure>
-<figure><a href="/images/Certificate_IEEEFNS2023.jpg"><img src="/images/gao/Certificate_IEEEFNS2023.webp" alt="IEEE Frontier Networking Symposium 2023" width="740" height="525" loading="lazy" decoding="async"></a><figcaption>IEEE Frontier Networking Symposium 2023</figcaption></figure>
-<figure><a href="/images/Certificate_PanelModerator2024.jpg"><img src="/images/gao/Certificate_PanelModerator2024.webp" alt="Panel moderator · 2024" width="740" height="520" loading="lazy" decoding="async"></a><figcaption>Panel moderator · 2024</figcaption></figure>
+<details><summary>Service certificates</summary><div class="gallery covers">
+<figure><a href="/images/VTSYPAmbassador.png"><img src="/images/gao/VTSYPAmbassador.webp" alt="IEEE VTS Young Professional Ambassador · 2024" width="740" height="569" loading="lazy" decoding="async"></a><figcaption>IEEE VTS Young Professional Ambassador · 2024</figcaption></figure>
+<figure><a href="/images/Certificate_MetaCom2023.png"><img src="/images/gao/Certificate_MetaCom2023.webp" alt="IEEE MetaCom · 2023" width="740" height="525" loading="lazy" decoding="async"></a><figcaption>IEEE MetaCom · 2023</figcaption></figure>
+<figure><a href="/images/Certificate_IEEEFNS2023.jpg"><img src="/images/gao/Certificate_IEEEFNS2023.webp" alt="IEEE ComSoc TEA Excellence Camp · 2023" width="740" height="525" loading="lazy" decoding="async"></a><figcaption>IEEE ComSoc TEA Excellence Camp · 2023</figcaption></figure>
+<figure><a href="/images/Certificate_PanelModerator2024.jpg"><img src="/images/gao/Certificate_PanelModerator2024.webp" alt="Leaders of Tomorrow · Panel moderator, 2024" width="740" height="520" loading="lazy" decoding="async"></a><figcaption>Leaders of Tomorrow · Panel moderator, 2024</figcaption></figure>
 </div>
 </details>
 </div>
