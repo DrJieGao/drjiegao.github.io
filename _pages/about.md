@@ -25,7 +25,9 @@ redirect_from:
 </section>
 <aside class="notice" id="open-positions">
   <strong>Graduate positions for 2027</strong>
-  <p>Funded master’s and PhD positions in my group for the 2027 intake have been filled. I am not looking for additional graduate students for 2027 and may be unable to respond to every inquiry.</p>
+  <p>Funded master’s and PhD positions in my group for the 2027 intake have been filled. 
+    <!-- I am not looking for additional graduate students for 2027 and may be unable to respond to every inquiry. -->
+  </p>
 </aside>
 
 <h2 id="short-bio">Academic profile</h2>
