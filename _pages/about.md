@@ -125,14 +125,16 @@ redirect_from:
 </details>
 <h2 id="awards-and-honors">Awards and honors</h2>
 <ul class="news">
-  <li><span>2025</span><span>IEEE VTS OJVT Best Paper Award</span></li>
+  <li><span>2026</span><span>IEEE Transactions on Cognitive Communications and Networking Exemplary Editor Award</span></li>
+  <li><span>2025</span><span>IEEE Open Journal of Vehicular Technology Best Paper Award</span></li>
   <li><span>2024</span><span>IEEE Best Land Transportation Paper Award</span></li>
   <li><span>2024</span><span>IEEE SmartWorld Congress Outstanding Service Award</span></li>
-  <li><span>2024</span><span>IEEE Open Journal of the Communications Society Best Editor Award</span></li>
+  <li><span>2024</span><span>IEEE Open Journal of the Communications Society Exemplary Editor Award</span></li>
   <li><span>2021</span><span>Early-Stage Investigator Grant Award — Wisconsin Space Grant Consortium</span></li>
   <li><span>2018</span><span>IEEE Transactions on Vehicular Technology Top Reviewer Award</span></li>
 </ul>
 <details><summary>Award certificates</summary><div class="gallery ">
+<figure><a href="/images/TCCNEEAward2026.png"><img src="/images/gao/OJVTAwardCertificate.webp" alt="IEEE VTS OJVT Best Paper Award 2025" width="740" height="522" loading="lazy" decoding="async"></a><figcaption>IEEE TCCN Exemplary Editor Award 2026</figcaption></figure>
 <figure><a href="/images/OJVTAwardCertificate.jpg"><img src="/images/gao/OJVTAwardCertificate.webp" alt="IEEE VTS OJVT Best Paper Award 2025" width="740" height="522" loading="lazy" decoding="async"></a><figcaption>IEEE VTS OJVT Best Paper Award 2025</figcaption></figure>
 <figure><a href="/images/Award_IEEEBestLandTransportation2024.jpg"><img src="/images/gao/Award_IEEEBestLandTransportation2024.webp" alt="IEEE Best Land Transportation Paper Award 2024" width="740" height="573" loading="lazy" decoding="async"></a><figcaption>IEEE Best Land Transportation Paper Award 2024</figcaption></figure>
 <figure><a href="/images/Award_IEEEService2024.jpg"><img src="/images/gao/Award_IEEEService2024.webp" alt="IEEE SmartWorld Congress Outstanding Service Award 2024" width="740" height="528" loading="lazy" decoding="async"></a><figcaption>IEEE SmartWorld Congress Outstanding Service Award 2024</figcaption></figure>
