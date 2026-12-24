@@ -24,7 +24,7 @@ redirect_from:
 <img src="/images/gao/Bio_Photo_2024.webp" alt="Portrait of Jie Gao" width="380" height="456" fetchpriority="high" decoding="async">
 </section>
 <aside class="notice" id="open-positions">
-  <strong>Graduate positions for 2027</strong>
+  <strong>Graduate positions</strong>
   <p>Funded master’s and PhD positions in my group for the 2027 intake have been filled. 
     <!-- I am not looking for additional graduate students for 2027 and may be unable to respond to every inquiry. -->
   </p>
