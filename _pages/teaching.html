@@ -1,77 +1,685 @@
 ---
 layout: academic
 title: "Teaching"
-excerpt: "Courses and student evaluations at Carleton University, Marquette University and the University of Alberta, with links to supervised capstone projects."
+excerpt: "Courses and student evaluations at Carleton, Marquette, and the University of Alberta, plus capstone and senior design projects at Carleton and Marquette."
 permalink: /teaching/
 ---
 
+<style>
+
+/* University headings */
+
+.university {
+  font: normal 1.6rem/1.24 Georgia, serif;
+  letter-spacing: -.018em;
+  margin: 1.9rem 0 .8rem;
+}
+
+/* Courses */
+
+.courses h4 {
+  margin: 0;
+  font-size: 1.13rem;
+}
+
+.jumps a {
+  white-space: nowrap;
+}
+
+#courses + p {
+  font-size: 1rem;
+}
+
+/* Capstone projects */
+
+#capstones {
+  margin-top: 3.5rem;
+}
+
+.year {
+  display: grid;
+  grid-template-columns: 8.35rem minmax(0, 1fr);
+  gap: 0 1rem;
+  border-top: 1px solid var(--rule);
+  padding: 1.14rem 0 1.22rem;
+}
+
+.year h4 {
+  margin: 0;
+  color: var(--teal);
+  font-size: 1.02rem;
+  line-height: 1.55;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.year-note {
+  display: block;
+  color: var(--muted);
+  font-size: .92rem;
+  font-weight: 400;
+  margin-top: .18rem;
+}
+
+.project h5 {
+  font-size: 1.11rem;
+  color: var(--ink);
+  font-weight: 700;
+  margin: 0;
+  line-height: 1.42;
+  text-wrap: pretty;
+}
+
+.project + .project {
+  margin-top: 1.1rem;
+}
+
+.team {
+  font-size: 1rem;
+  line-height: 1.55;
+  margin-top: .32rem;
+  text-wrap: pretty;
+}
+
+.labeled {
+  display: grid;
+  grid-template-columns: 4.8rem minmax(0, 1fr);
+  gap: 0 .3rem;
+}
+
+.group {
+  font-weight: 600;
+  color: var(--teal);
+  font-size: .96rem;
+  line-height: 1.61;
+}
+
+/* Awards and recognition */
+
+.recognition {
+  display: flex;
+  gap: .15rem .95rem;
+  flex-wrap: wrap;
+  align-items: baseline;
+  margin-top: .26rem;
+  font-size: .93rem;
+}
+
+.recognition .note {
+  margin: 0;
+  font-size: inherit;
+}
+
+/* Earlier capstone projects */
+
+.earlier {
+  border-top: 1px solid var(--rule);
+  margin: .75rem 0 0;
+}
+
+.earlier summary {
+  padding: 1rem 0 .5rem;
+}
+
+/* Expandable course evaluations */
+
+.terms-history {
+  margin: .1rem 0 0;
+  color: var(--teal);
+}
+
+.terms-history summary {
+  font-size: .91rem;
+  font-weight: 600;
+  padding: .1rem 0;
+  width: fit-content;
+  line-height: 1.45;
+}
+
+.terms-history dl {
+  color: #243b4d;
+  margin-top: .16rem;
+}
+
+.terms-history summary:hover,
+.terms-history summary:focus-visible {
+  text-decoration: underline;
+}
+
+.course-scores {
+  min-width: 0;
+}
+
+/* Tablet layout */
+
+@media (max-width: 48rem) {
+  .year {
+    grid-template-columns: 1fr;
+    gap: .45rem;
+  }
+
+  .year-note {
+    display: inline-block;
+    margin: 0 0 0 .85rem;
+  }
+
+  .courses section {
+    gap: .4rem;
+  }
+
+  .university {
+    font-size: 1.4rem;
+  }
+}
+
+/* Mobile layout */
+
+@media (max-width: 36rem) {
+  .jumps {
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-content: start;
+    gap: .55rem 1.2rem;
+  }
+
+  .year {
+    padding-block: 1rem;
+  }
+
+  .project h5,
+  .courses h4 {
+    font-size: 1.04rem;
+  }
+
+  .labeled {
+    display: block;
+    margin-top: .55rem;
+  }
+
+  .group {
+    margin-right: .6rem;
+  }
+
+  .labeled > div {
+    display: inline;
+  }
+
+  .team {
+    font-size: .96rem;
+  }
+}
+
+@media (max-width: 22rem) {
+  .jumps {
+    column-gap: .75rem;
+    font-size: .87rem;
+  }
+}
+
+</style>
+
 <div class="content">
+
 <h1>Teaching</h1>
-<p class="lead">I teach networking, machine learning and security at Carleton University, where I also supervise <a href="/team/#capstones">student capstone projects</a>.</p>
+
+<p class="lead">
+  I teach networking, machine learning and security at Carleton
+  University, where I also supervise student capstone projects.
+</p>
+
 <nav class="links jumps" aria-label="On this page">
-  <a href="#carleton">Carleton</a>
-  <a href="#marquette">Marquette</a>
-  <a href="#alberta">Alberta</a>
+  <a href="#carleton">Carleton courses</a>
+  <a href="#marquette">Marquette courses</a>
+  <a href="#alberta">Alberta courses</a>
+  <a href="#capstones">Capstone projects</a>
 </nav>
-<p class="muted">Student evaluations use a five-point scale at Carleton and Alberta and a six-point scale at Marquette. Each score is shown on its original scale.</p>
-<h2 id="carleton">Carleton University</h2>
+
+
+<!-- =====================================================
+     COURSES
+     ===================================================== -->
+
+<h2 id="courses">Courses</h2>
+
+<p class="muted">
+  Student evaluations are shown on their original scales:
+  out of 5 at Carleton and Alberta, and out of 6 at Marquette.
+</p>
+
+
+<!-- Carleton University -->
+
+<h3 class="university" id="carleton">Carleton University</h3>
+
 <div class="courses">
-<section><h3><small>NET 2007</small>Basics of Transmission Systems</h3>
-<dl>
-  <div><dt>Winter 2026</dt><dd>4.49/5</dd></div>
-</dl></section>
-<section><h3><small>NET 3006</small>Network Management and Machine Learning</h3>
-<dl>
-  <div><dt>Winter 2026</dt><dd>3.39/5</dd></div>
-</dl></section>
-<section><h3><small>ITEC 5102 / SYSC 5500</small>Designing Secure Networking and Computer Systems</h3>
-<dl>
-  <div><dt>Fall 2025</dt><dd>4.8/5</dd></div>
-  <div><dt>Fall 2024</dt><dd>4.54/5</dd></div>
-  <div><dt>Fall 2023</dt><dd>4.66/5</dd></div>
-</dl></section>
-<section><h3><small>IRM 4005 / OSS 4005</small>Introduction to Deep Learning</h3>
-<dl>
-  <div><dt>Fall 2024</dt><dd>4.06/5</dd></div>
-  <div><dt>Fall 2023</dt><dd>4.36/5</dd></div>
-</dl></section>
-<section><h3><small>NET 3006</small>Network Management and Measurement</h3>
-<dl>
-  <div><dt>Winter 2025</dt><dd>3.96/5</dd></div>
-  <div><dt>Winter 2024</dt><dd>4.66/5</dd></div>
-  <div><dt>Winter 2023</dt><dd>4.57/5</dd></div>
-</dl></section>
-<section><h3><small>IRM 4002</small>Network Technology</h3>
-<dl>
-  <div><dt>Fall 2022</dt><dd>4.79/5</dd></div>
-</dl></section>
+
+  <section>
+    <h4>
+      <small>NET 2007</small>
+      Basics of Transmission Systems
+    </h4>
+    <dl>
+      <div><dt>Winter 2026</dt><dd>4.49/5</dd></div>
+    </dl>
+  </section>
+
+  <section>
+    <h4>
+      <small>NET 3006</small>
+      Network Management and Machine Learning
+    </h4>
+    <dl>
+      <div><dt>Winter 2026</dt><dd>3.39/5</dd></div>
+    </dl>
+  </section>
+
+  <section>
+    <h4>
+      <small>ITEC 5102 / SYSC 5500</small>
+      Designing Secure Networking and Computer Systems
+    </h4>
+    <dl>
+      <div><dt>Fall 2025</dt><dd>4.8/5</dd></div>
+      <div><dt>Fall 2024</dt><dd>4.54/5</dd></div>
+      <div><dt>Fall 2023</dt><dd>4.66/5</dd></div>
+    </dl>
+  </section>
+
+  <section>
+    <h4>
+      <small>IRM 4005 / OSS 4005</small>
+      Introduction to Deep Learning
+    </h4>
+    <dl>
+      <div><dt>Fall 2024</dt><dd>4.06/5</dd></div>
+      <div><dt>Fall 2023</dt><dd>4.36/5</dd></div>
+    </dl>
+  </section>
+
+  <section>
+    <h4>
+      <small>NET 3006</small>
+      Network Management and Measurement
+    </h4>
+    <dl>
+      <div><dt>Winter 2025</dt><dd>3.96/5</dd></div>
+      <div><dt>Winter 2024</dt><dd>4.66/5</dd></div>
+      <div><dt>Winter 2023</dt><dd>4.57/5</dd></div>
+    </dl>
+  </section>
+
+  <section>
+    <h4>
+      <small>IRM 4002</small>
+      Network Technology
+    </h4>
+    <dl>
+      <div><dt>Fall 2022</dt><dd>4.79/5</dd></div>
+    </dl>
+  </section>
+
 </div>
-<h2 id="marquette">Marquette University</h2>
+
+
+<!-- Marquette University -->
+
+<h3 class="university" id="marquette">Marquette University</h3>
+
 <div class="courses">
-<section><h3><small>COEN 4650 / EECE 5650</small>Introduction to Algorithms</h3>
-<dl>
-  <div><dt>Spring 2022</dt><dd>5.5/6</dd></div>
-</dl></section>
-<section><h3><small>ELEN 4550 / EECE 5550</small>Optimization for Engineers</h3>
-<dl>
-  <div><dt>Fall 2021</dt><dd>5.4/6</dd></div>
-</dl></section>
-<section><h3><small>COEN 4690 / EECE 5690</small>Computer Networks</h3>
-<dl>
-  <div><dt>Spring 2022</dt><dd>5.3/6</dd></div>
-  <div><dt>Spring 2021</dt><dd>5.8/6</dd></div>
-</dl></section>
-<section><h3><small>ELEN 4590 / EECE 5590</small>Wireless Communications</h3>
-<dl>
-  <div><dt>Fall 2021</dt><dd>5.9/6</dd></div>
-  <div><dt>Fall 2020</dt><dd>5.6/6</dd></div>
-</dl></section>
+
+  <section>
+    <h4>
+      <small>COEN 4650 / EECE 5650</small>
+      Introduction to Algorithms
+    </h4>
+    <dl>
+      <div><dt>Spring 2022</dt><dd>5.5/6</dd></div>
+    </dl>
+  </section>
+
+  <section>
+    <h4>
+      <small>ELEN 4550 / EECE 5550</small>
+      Optimization for Engineers
+    </h4>
+    <dl>
+      <div><dt>Fall 2021</dt><dd>5.4/6</dd></div>
+    </dl>
+  </section>
+
+  <section>
+    <h4>
+      <small>COEN 4690 / EECE 5690</small>
+      Computer Networks
+    </h4>
+    <dl>
+      <div><dt>Spring 2022</dt><dd>5.3/6</dd></div>
+      <div><dt>Spring 2021</dt><dd>5.8/6</dd></div>
+    </dl>
+  </section>
+
+  <section>
+    <h4>
+      <small>ELEN 4590 / EECE 5590</small>
+      Wireless Communications
+    </h4>
+    <dl>
+      <div><dt>Fall 2021</dt><dd>5.9/6</dd></div>
+      <div><dt>Fall 2020</dt><dd>5.6/6</dd></div>
+    </dl>
+  </section>
+
 </div>
-<h2 id="alberta">University of Alberta</h2>
+
+
+<!-- University of Alberta -->
+
+<h3 class="university" id="alberta">University of Alberta</h3>
+
 <div class="courses">
-<section><h3><small>ECE 487</small>Data Communication Networks</h3>
-<dl>
-  <div><dt>Fall 2015</dt><dd>4.36/5</dd></div>
-</dl></section>
+
+  <section>
+    <h4>
+      <small>ECE 487</small>
+      Data Communication Networks
+    </h4>
+    <dl>
+      <div><dt>Fall 2015</dt><dd>4.36/5</dd></div>
+    </dl>
+  </section>
+
 </div>
+
+
+<!-- =====================================================
+     CAPSTONE PROJECTS
+     ===================================================== -->
+
+<section class="capstone-list" aria-labelledby="capstones">
+
+<h2 id="capstones">Capstone projects</h2>
+
+
+<!-- Carleton University -->
+
+<div id="carleton-capstones">
+
+<h3 class="university">Carleton University</h3>
+
+
+<!-- 2026–2027 -->
+
+<section class="year">
+
+  <h4>2026–2027<span class="year-note">Ongoing</span></h4>
+
+  <div>
+
+    <article class="project">
+
+      <h5>Entanglement Routing in Quantum Networks: A Simulation-based Study</h5>
+
+      <div class="team labeled">
+        <span class="group">Group 1</span>
+        <div>
+          Andrew Dopplinger, Yusef Osman, Manzi Karama,
+          and Cole Smith
+        </div>
+      </div>
+
+      <div class="team labeled">
+        <span class="group">Group 2</span>
+        <div>
+          Stefan Boudriau, Housein Shaib, Will Moore-Crispin,
+          and Derek Burns
+        </div>
+      </div>
+
+    </article>
+
+  </div>
+
+</section>
+
+
+<!-- 2025–2026 -->
+
+<section class="year">
+
+  <h4>2025–2026</h4>
+
+  <div>
+
+    <article class="project">
+      <h5>Training Cooperative Defense Agents using Multiagent Reinforcement Learning</h5>
+      <div class="team">
+        Taleiven Goundan, Saravanan Rajeswaran, Djimon Watson,
+        Carol Kassabaki, Justin Le, and Adeolu Agboola
+      </div>
+    </article>
+
+    <article class="project">
+      <h5>Graph Neural Networks-Empowered Access Scheduling for 6G Industrial IoT Networks</h5>
+      <div class="team">
+        Yousef Hamed, Aleksandar Perosevic, Kayd Elmi,
+        Samuel Grenier, and Cineth Marakawatte
+      </div>
+    </article>
+
+  </div>
+
+</section>
+
+
+<!-- 2024–2025 -->
+
+<section class="year">
+
+  <h4>2024–2025</h4>
+
+  <div>
+
+    <article class="project">
+
+      <h5>Reinforcement Learning-based Training of Autonomous Defensive Cyber Agents</h5>
+
+      <div class="team labeled">
+
+        <span class="group">Group 1</span>
+
+        <div>
+          Ethan Morphew, Corey Nearing, Jason Huo, Nick Martins,
+          Paul Crawford, and Felix Hutnyk
+
+          <div class="recognition">
+            <span class="note">Best Capstone Project Video Award</span>
+            <a href="https://www.youtube.com/watch?v=kst3kYJ_RC4">Watch on YouTube</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="team labeled">
+        <span class="group">Group 2</span>
+        <div>
+          Tarnvir Hans, Kevin Zhong, Adeeb Fahim,
+          Hussen Yusuf, Ryan Ewing, and Laith Al Bbili
+        </div>
+      </div>
+
+    </article>
+
+    <article class="project">
+      <h5>Simulation of Routing and Load Balancing in Low-Earth Orbit (LEO) Satellite Network</h5>
+      <div class="team">
+        Dawson Berry, Alex Vohsemer, Alex Wang,
+        Abdulrahman Abu Alhussein, Dylan Doyle, and Nick Smith
+      </div>
+    </article>
+
+  </div>
+
+</section>
+
+
+<!-- 2023–2024 -->
+
+<section class="year">
+
+  <h4>2023–2024</h4>
+
+  <div>
+
+    <article class="project">
+      <h5>Simulation of Routing and Load Balancing in Low-Earth Orbit (LEO) Satellite Networks</h5>
+      <div class="team">
+        Sayfullah Eid, Madeline Quang, Marise Uhlig,
+        Oreoluwa Adegbesan, and Anthony Okah
+      </div>
+    </article>
+
+    <article class="project">
+      <h5>Deep Learning for Open Radio Access Network (O-RAN) in Simulated Environment</h5>
+      <div class="team">
+        Jacky Liang, Jacob Richer, Joshua Smith,
+        Shubhangi Bhatia, Minsoo Kim, and Amr Mohammad
+      </div>
+    </article>
+
+  </div>
+
+</section>
+
+
+<!-- 2022–2023 -->
+
+<section class="year">
+
+  <h4>2022–2023</h4>
+
+  <div>
+
+    <article class="project">
+
+      <h5>Simulation of Routing and Load Balancing in Low-Earth Orbit (LEO) Satellite Networks</h5>
+
+      <div class="team">
+
+        Kyle MacDonald, Martin Sasseville, Tolu Adebayo,
+        and Garrett Dunford
+
+        <div class="recognition">
+          <span class="note">IEEE Communications Society TEA Excellence Camp Silver Medal Award</span>
+          <a href="/images/FNSmedal.png">View award</a>
+        </div>
+
+      </div>
+
+    </article>
+
+    <article class="project">
+      <h5>Routing and Load Balancing in Multilayered Telecommunication Satellite Network</h5>
+      <div class="team">
+        Noah Arcand De Silva, Basma Delaimi,
+        Ian Fortier, and Ranul Jayasinha
+      </div>
+    </article>
+
+  </div>
+
+</section>
+
 </div>
+
+
+<!-- Marquette University -->
+
+<h3 class="university">Marquette University</h3>
+
+<section class="year" id="marquette-design">
+
+  <h4>2021–2022<span class="year-note">Senior design</span></h4>
+
+  <article class="project">
+    <h5>LEO Satellite Network Simulation</h5>
+    <div class="team">
+      Jack Bielinski, Nick Schaller, Rees Gray,
+      Alec Huynh, and Nina Lutz
+    </div>
+  </article>
+
+</section>
+
+</section>
+
+</div>
+
+
+<!-- =====================================================
+     AUTOMATIC EXPANDABLE SECTIONS
+     ===================================================== -->
+
+<script>
+(() => {
+
+  // Display only the two most recent course evaluations.
+  // Keep each course's evaluations in newest-first order.
+
+  for (const scores of document.querySelectorAll('.courses section > dl')) {
+
+    const older = Array.from(scores.children).slice(2);
+
+    if (!older.length) continue;
+
+    const group = document.createElement('div');
+    group.className = 'course-scores';
+
+    const history = document.createElement('details');
+    history.className = 'terms-history';
+
+    const summary = document.createElement('summary');
+    summary.textContent = 'Earlier terms';
+
+    const code = scores.previousElementSibling.querySelector('small');
+
+    summary.setAttribute(
+      'aria-label',
+      'Earlier terms for ' + code.textContent
+    );
+
+    const list = document.createElement('dl');
+
+    scores.before(group);
+    group.append(scores, history);
+    list.append(...older);
+    history.append(summary, list);
+
+  }
+
+
+  // Display the five most recent Carleton academic years.
+  // Earlier years are automatically placed in an expandable section.
+  // Marquette projects are not affected.
+
+  const carleton = document.querySelector('#carleton-capstones');
+
+  const earlierYears = Array.from(
+    carleton.querySelectorAll(':scope > .year')
+  ).slice(5);
+
+  if (earlierYears.length) {
+
+    const archive = document.createElement('details');
+    archive.className = 'earlier';
+
+    const summary = document.createElement('summary');
+    summary.textContent = 'Earlier Carleton projects';
+
+    archive.append(summary, ...earlierYears);
+    carleton.append(archive);
+
+  }
+
+})();
+</script>
